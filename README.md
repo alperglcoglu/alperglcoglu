@@ -1,4 +1,4 @@
-<img src="github-banner.png" alt="Alper Gulcuoglu — Embedded Systems & Edge AI" width="100%">
+<img src="github-banner.svg" alt="Alper Gülcüoğlu: AI agents and embedded systems" width="100%">
 
 <p align="center">
   <img src="GitHub%20Mascot%20Cat%20Ears.gif" height="110" alt="">
