@@ -19,8 +19,8 @@ I build AI agents that check their work instead of guessing, and firmware that r
 
 - 🔧 Embedded software intern @ **Defense Industry** 
 - 🌍 Exchange student in **Sweden** · IoT Research intern in **Madrid**
-- 🧠 Interests: AI agents, Edge AI / TinyML, safety-critical firmware
-- 💬 Ask me about: Claude Code plugins, MCP, bare-metal C, ML on MCUs
+- 🧠 Interests: LLMs, AI agents, machine learning, Edge AI / TinyML, embedded systems, safety-critical firmware
+- 💬 Ask me about: LLMs, AI agents, RAG, ML on MCUs, bare-metal C
 
 ## 🚀 Featured Projects
 
