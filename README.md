@@ -3,7 +3,7 @@
 <p align="center">
   <img src="GitHub%20Mascot%20Cat%20Ears.gif" height="110" alt="">
   <a href="https://github.com/alperglcoglu">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=600&center=true&vCenter=true&width=520&lines=%E2%9C%A8+Alper+Gulcuoglu+%E2%9C%A8;Welcome+To+My+Profile+%f0%9f%91%80;Embedded+Software+Engineer;Edge+AI+%2F+TinyML+on+Microcontrollers" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=600&center=true&vCenter=true&width=520&lines=%E2%9C%A8+Alper+Gulcuoglu+%E2%9C%A8;Welcome+To+My+Profile+%f0%9f%91%80;AI+Agents+%26+Developer+Tools;Embedded+Software+%26+Edge+AI" alt="Typing SVG" />
   </a>
   <img src="https://raw.githubusercontent.com/CagatayAkkas/CagatayAkkas/main/img/EatSleepCodeRepeat.gif" height="110" alt="">
 </p>
@@ -15,20 +15,20 @@
 
 ## 👋 About Me
 
-Electronics & Communication Engineering graduate, building intelligence that runs *on the device* — from register-level firmware to TinyML models on microcontrollers.
+I build AI agents that check their work instead of guessing, and firmware that runs close to the hardware. My background is in Electronics & Communication Engineering.
 
 - 🔧 Embedded software intern @ **Defense Industry** 
 - 🌍 Exchange student in **Sweden** · IoT Research intern in **Madrid**
-- 🧠 Interests: Edge AI / TinyML, signal processing, safety-critical firmware
-- 💬 Ask me about: bare-metal C, SPI/I²C/UART drivers, ML on MCUs
+- 🧠 Interests: AI agents, Edge AI / TinyML, safety-critical firmware
+- 💬 Ask me about: Claude Code plugins, MCP, bare-metal C, ML on MCUs
 
 ## 🚀 Featured Projects
 
 | Project | Description | Stack |
 |---|---|---|
-| [**TinyML Misfire Detection**](https://github.com/alperglcoglu/REPO_ADI) | Engine misfire detection & prediction running on a TI TMS570LC4357 | C · TensorFlow Lite Micro · TMS570 |
-| [**Bare-metal STM32 SPI Driver**](https://github.com/alperglcoglu/REPO_ADI) | Register-level SPI driver for STM32F407 + STM32 ↔ ESP32-C3 link | C · STM32F407 · ESP32-C3 |
-| [**HomeMate**](https://github.com/alperglcoglu/REPO_ADI) | Home-management PWA for roommates | JavaScript · PWA |
+| [**Orkestr**](https://github.com/alperglcoglu/orkestr) | Claude Code plugin with 10 role-based agents and 7 skills that plan, build in parallel and review code | JavaScript · Claude Code |
+| [**Advanced RAG**](https://github.com/alperglcoglu/Advanced-RAG) | Document Q&A that grades its sources and checks answers for hallucinations (course project) | Python · LangGraph · ChromaDB |
+| [**STM32F407 Drivers**](https://github.com/alperglcoglu/stm32f407xx-drivers) | Register-level peripheral drivers written without HAL (in progress) | C · STM32 |
 
 ## 🛠️ Tech Stack
 
@@ -46,6 +46,8 @@ Electronics & Communication Engineering graduate, building intelligence that run
 <p align="left">
   <img src="https://img.shields.io/badge/Python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54" alt="Python">
   <img src="https://img.shields.io/badge/TensorFlow_Lite-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white" alt="TensorFlow">
+  <img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge&logo=langgraph&logoColor=white" alt="LangGraph">
+  <img src="https://img.shields.io/badge/MCP-444444?style=for-the-badge&logo=modelcontextprotocol&logoColor=white" alt="MCP">
   <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy">
 </p>
 
